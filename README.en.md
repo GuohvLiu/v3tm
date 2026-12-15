@@ -4,7 +4,7 @@
 
 An admin front-end template built with Vue 3, TypeScript and Vite. It ships dynamic routing, RBAC, design tokens, a complete mock layer, and working pages for users, roles, menus, permissions, notifications, logs, settings and a knowledge base — a starting point for internal tools rather than a demo.
 
-[![version](https://img.shields.io/badge/version-0.2.0-blue.svg)](https://github.com/GuohvLiu/v3tm/releases)[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)[![ci](https://github.com/GuohvLiu/v3tm/actions/workflows/ci.yml/badge.svg)](https://github.com/GuohvLiu/v3tm/actions/workflows/ci.yml)[![docs](https://github.com/GuohvLiu/v3tm/actions/workflows/docs.yml/badge.svg)](https://github.com/GuohvLiu/v3tm/actions/workflows/docs.yml)[![Vue](https://img.shields.io/badge/Vue-3.5-42b883.svg)](https://vuejs.org)[![Vite](https://img.shields.io/badge/Vite-8-646cff.svg)](https://vite.dev)[![TypeScript](https://img.shields.io/badge/TypeScript-6-3178c6.svg)](https://www.typescriptlang.org)[![Element Plus](https://img.shields.io/badge/Element%20Plus-2.14-409eff.svg)](https://element-plus.org)[![Node](https://img.shields.io/badge/node-%3E%3D22-339933.svg)](https://nodejs.org)[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![version](https://img.shields.io/badge/version-0.2.0-blue.svg)](https://github.com/GuohvLiu/v3tm/releases)[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)[![ci](https://github.com/GuohvLiu/v3tm/actions/workflows/ci.yml/badge.svg)](https://github.com/GuohvLiu/v3tm/actions/workflows/ci.yml)[![docs](https://github.com/GuohvLiu/v3tm/actions/workflows/docs.yml/badge.svg)](https://github.com/GuohvLiu/v3tm/actions/workflows/docs.yml)[![Vue](https://img.shields.io/badge/Vue-3.5-42b883.svg)](https://vuejs.org)[![Vite](https://img.shields.io/badge/Vite-8-646cff.svg)](https://vite.dev)[![TypeScript](https://img.shields.io/badge/TypeScript-6-3178c6.svg)](https://www.typescriptlang.org)[![Element Plus](https://img.shields.io/badge/Element%20Plus-2.14-409eff.svg)](https://element-plus.org)[![Node](https://img.shields.io/badge/node-%3E%3D22-339933.svg)](https://nodejs.org)[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 Live demo: https://v3tm.guohv.com/ · Documentation: https://v3tm.guohv.com/docs/
 
@@ -73,18 +73,18 @@ npm run site:preview -- --port 4180
 
 ## What is included
 
-| Area        | Implementation                                                                                                                                                                                      |
-| ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Stack       | Vue 3.5, Vite 8, TypeScript 6, Element Plus, Pinia, Vue Router, vue-i18n                                                                                                                            |
-| Routing     | Menu-driven dynamic routes from the backend; directory, menu and button nodes; deep-link fallback                                                                                                   |
-| Permissions | Route guards plus a `v-permission` directive for button-level checks; codes come from the profile payload                                                                                           |
-| Requests    | Axios wrapper with single-flight token refresh, queued replay, unified error codes, mock adapter                                                                                                    |
-| State       | Modular Pinia stores split by domain: user, menu, theme, notification, config                                                                                                                       |
-| i18n        | Complete Chinese and English packs, switchable from the header; preferences persisted locally                                                                                                       |
-| Theme       | CSS variables plus Less tokens; light, dark and brand colour are switchable at runtime                                                                                                              |
-| Mock        | Menus, users, roles, dictionaries, notifications, logs, help and metrics are all mocked                                                                                                             |
-| Pages       | User, role, menu, permission, notification, log and session centres; system settings; help centre; knowledge base                                                                                   |
-| Tooling     | Apache-2.0, ESLint with accessibility rules (0 warnings), Prettier, Vitest with a coverage floor, Playwright smoke tests, Git hooks, a ten-step GitHub Actions gate and production dependency audit |
+| Area        | Implementation                                                                                                                                                                               |
+| ----------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Stack       | Vue 3.5, Vite 8, TypeScript 6, Element Plus, Pinia, Vue Router, vue-i18n                                                                                                                     |
+| Routing     | Menu-driven dynamic routes from the backend; directory, menu and button nodes; deep-link fallback                                                                                            |
+| Permissions | Route guards plus a `v-permission` directive for button-level checks; codes come from the profile payload                                                                                    |
+| Requests    | Axios wrapper with single-flight token refresh, queued replay, unified error codes, mock adapter                                                                                             |
+| State       | Modular Pinia stores split by domain: user, menu, theme, notification, config                                                                                                                |
+| i18n        | Complete Chinese and English packs, switchable from the header; preferences persisted locally                                                                                                |
+| Theme       | CSS variables plus Less tokens; light, dark and brand colour are switchable at runtime                                                                                                       |
+| Mock        | Menus, users, roles, dictionaries, notifications, logs, help and metrics are all mocked                                                                                                      |
+| Pages       | User, role, menu, permission, notification, log and session centres; system settings; help centre; knowledge base                                                                            |
+| Tooling     | MIT, ESLint with accessibility rules (0 warnings), Prettier, Vitest with a coverage floor, Playwright smoke tests, Git hooks, a ten-step GitHub Actions gate and production dependency audit |
 
 ## Layout
 
@@ -217,6 +217,6 @@ Run `npm run verify` before opening a pull request; also run `npm run test:e2e` 
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE); `package.json` declares `Apache-2.0`, copyright `Copyright 2026 GuohvLiu`.
+MIT License. See [LICENSE](LICENSE); `package.json` declares `MIT`, copyright `Copyright 2026 GuohvLiu`.
 
 Third-party packages keep their own licenses; check them individually before use.
