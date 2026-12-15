@@ -6,10 +6,15 @@ const root = process.cwd();
 const docsDist = path.join(root, "docs-site", ".vitepress", "dist");
 const appDist = path.join(root, "dist");
 const siteDist = path.join(root, "dist-site");
-// 文档站挂在 /docs/，应用直接占用站点根路径
-const rawDocsBase = process.env.DOCS_BASE || "/docs/";
+// 站点可能挂在子路径下（GitHub Pages 的 /仓库名/），所有产物都跟着走
+const siteBase = (() => {
+  const trimmed = (process.env.SITE_BASE || "/").replace(/\/+$/, "");
+  return trimmed ? `${trimmed}/` : "/";
+})();
+// 文档站挂在 <站点根>/docs/，应用占用站点根路径
+const rawDocsBase = process.env.DOCS_BASE || `${siteBase}docs/`;
 const docsBase = rawDocsBase.endsWith("/") ? rawDocsBase : `${rawDocsBase}/`;
-const appBase = "/";
+const appBase = siteBase;
 
 /** 构建阶段使用的 npm 入口；Windows 下 .cmd 需要 shell 解析 */
 const npm = process.platform === "win32" ? "npm.cmd" : "npm";
