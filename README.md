@@ -4,7 +4,7 @@
 
 Vue 3 + TypeScript + Vite 的中后台前端模板，内置动态路由、RBAC 权限、主题令牌、Mock 接口、通知/日志/知识库等业务页面，适合作为企业后台项目的起点。
 
-[![version](https://img.shields.io/badge/version-0.2.0-blue.svg)](https://github.com/GuohvLiu/v3tm/releases)[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)[![ci](https://github.com/GuohvLiu/v3tm/actions/workflows/ci.yml/badge.svg)](https://github.com/GuohvLiu/v3tm/actions/workflows/ci.yml)[![docs](https://github.com/GuohvLiu/v3tm/actions/workflows/docs.yml/badge.svg)](https://github.com/GuohvLiu/v3tm/actions/workflows/docs.yml)[![Vue](https://img.shields.io/badge/Vue-3.5-42b883.svg)](https://vuejs.org)[![Vite](https://img.shields.io/badge/Vite-8-646cff.svg)](https://vite.dev)[![TypeScript](https://img.shields.io/badge/TypeScript-6-3178c6.svg)](https://www.typescriptlang.org)[![Element Plus](https://img.shields.io/badge/Element%20Plus-2.14-409eff.svg)](https://element-plus.org)[![Node](https://img.shields.io/badge/node-%3E%3D22-339933.svg)](https://nodejs.org)[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![version](https://img.shields.io/badge/version-0.2.0-blue.svg)](https://github.com/GuohvLiu/v3tm/releases)[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)[![ci](https://github.com/GuohvLiu/v3tm/actions/workflows/ci.yml/badge.svg)](https://github.com/GuohvLiu/v3tm/actions/workflows/ci.yml)[![docs](https://github.com/GuohvLiu/v3tm/actions/workflows/docs.yml/badge.svg)](https://github.com/GuohvLiu/v3tm/actions/workflows/docs.yml)[![Vue](https://img.shields.io/badge/Vue-3.5-42b883.svg)](https://vuejs.org)[![Vite](https://img.shields.io/badge/Vite-8-646cff.svg)](https://vite.dev)[![TypeScript](https://img.shields.io/badge/TypeScript-6-3178c6.svg)](https://www.typescriptlang.org)[![Element Plus](https://img.shields.io/badge/Element%20Plus-2.14-409eff.svg)](https://element-plus.org)[![Node](https://img.shields.io/badge/node-%3E%3D22-339933.svg)](https://nodejs.org)[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 在线演示：https://v3tm.guohv.com/ ｜ 在线文档：https://v3tm.guohv.com/docs/
 
@@ -73,18 +73,18 @@ npm run site:preview -- --port 4180
 
 ## 能力矩阵
 
-| 能力   | 当前实现                                                                                                                                      |
-| ------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| 技术栈 | Vue 3.5、Vite 8、TypeScript 6、Element Plus、Pinia、Vue Router、vue-i18n                                                                      |
-| 路由   | 后端菜单驱动动态路由，支持目录/菜单/按钮节点与深链兜底                                                                                        |
-| 权限   | 路由守卫 + `v-permission` 按钮级权限，权限码从 profile 下发                                                                                   |
-| 请求层 | Axios 封装、单飞续期、失败排队重放、统一错误码与 Mock 适配                                                                                    |
-| 状态   | Pinia 模块化 store，用户/菜单/主题/通知/配置按域拆分                                                                                          |
-| 国际化 | 中英双语言包完整，顶栏可切换；语言与主题偏好本地持久化                                                                                        |
-| 主题   | CSS 变量 + Less 令牌，亮色/暗色/主题色可切换                                                                                                  |
-| Mock   | 菜单、用户、角色、字典、通知、日志、帮助、指标等接口内置 Mock                                                                                 |
-| 业务页 | 用户中心、角色中心、菜单中心、权限中心、通知中心、日志中心、系统设置、帮助中心、知识库                                                        |
-| 工程   | Apache-2.0、ESLint（含无障碍规则，当前 0 警告）、Prettier、Vitest 与覆盖率门槛、Playwright 冒烟、Git hooks、GitHub Actions 门禁与生产依赖审计 |
+| 能力   | 当前实现                                                                                                                               |
+| ------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| 技术栈 | Vue 3.5、Vite 8、TypeScript 6、Element Plus、Pinia、Vue Router、vue-i18n                                                               |
+| 路由   | 后端菜单驱动动态路由，支持目录/菜单/按钮节点与深链兜底                                                                                 |
+| 权限   | 路由守卫 + `v-permission` 按钮级权限，权限码从 profile 下发                                                                            |
+| 请求层 | Axios 封装、单飞续期、失败排队重放、统一错误码与 Mock 适配                                                                             |
+| 状态   | Pinia 模块化 store，用户/菜单/主题/通知/配置按域拆分                                                                                   |
+| 国际化 | 中英双语言包完整，顶栏可切换；语言与主题偏好本地持久化                                                                                 |
+| 主题   | CSS 变量 + Less 令牌，亮色/暗色/主题色可切换                                                                                           |
+| Mock   | 菜单、用户、角色、字典、通知、日志、帮助、指标等接口内置 Mock                                                                          |
+| 业务页 | 用户中心、角色中心、菜单中心、权限中心、通知中心、日志中心、系统设置、帮助中心、知识库                                                 |
+| 工程   | MIT、ESLint（含无障碍规则，当前 0 警告）、Prettier、Vitest 与覆盖率门槛、Playwright 冒烟、Git hooks、GitHub Actions 门禁与生产依赖审计 |
 
 ## 目录
 
@@ -217,6 +217,6 @@ Cloudflare Workers Builds 配置：
 
 ## 许可证
 
-本项目采用 [Apache License 2.0](LICENSE)。`package.json` 的 `license` 已同步为 `Apache-2.0`，版权声明为 `Copyright 2026 GuohvLiu`。
+本项目采用 [MIT License](LICENSE)。`package.json` 的 `license` 已同步为 `MIT`，版权声明为 `Copyright 2026 GuohvLiu`。
 
 依赖包各自遵循其开源许可证，使用前请单独核查。

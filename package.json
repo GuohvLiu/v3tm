@@ -13,7 +13,7 @@
     "i18n"
   ],
   "author": "GuohvLiu",
-  "license": "Apache-2.0",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/GuohvLiu/v3tm.git"
