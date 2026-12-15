@@ -283,9 +283,9 @@ const tabItems = computed(() => [
 ]);
 
 const businessItems = [
-  { key: "table", docs: "https://GuohvLiu.github.io/V3TM/business/pro-table" },
-  { key: "form", docs: "https://GuohvLiu.github.io/V3TM/business/pro-form" },
-  { key: "chart", docs: "https://GuohvLiu.github.io/V3TM/business/base-chart" }
+  { key: "table", docs: "https://GuohvLiu.github.io/v3tm/business/pro-table" },
+  { key: "form", docs: "https://GuohvLiu.github.io/v3tm/business/pro-form" },
+  { key: "chart", docs: "https://GuohvLiu.github.io/v3tm/business/base-chart" }
 ];
 
 const openDocs = (url: string): void => {
