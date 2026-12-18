@@ -199,6 +199,17 @@ Cloudflare Workers Builds 配置：
 
 应用占站点根路径，文档站挂在 `/docs/`。`worker/index.js` 在 `/docs/` 之外做应用深链回退，旧的 `/demo-app/*` 地址会 301 到根路径；根目录 `404.html` 由 `not_found_handling` 处理。
 
+构建也在 Cloudflare 那边跑，仓库里不用存部署令牌；Worker 名与 `assets.directory` 写在根目录 `wrangler.jsonc`，面板里的构建变量改完要重新触发一次构建才生效。
+
+### GitHub Pages
+
+`docs.yml` 把同一个站点发到 Pages，作为镜像：推 `main` 后跑 `npm run site:build`，`SITE_BASE` 由 workflow 按仓库名拼成 `/<repo>/`，产物 `dist-site` 上传后交给 `deploy-pages`。
+
+- 仓库 **Settings → Pages** 的 Source 要选 **GitHub Actions**，否则工作流没有发布权限。
+- 不需要 Secret，权限靠 workflow 里声明的 `pages: write` 与 `id-token: write`。
+- `fetch-depth: 0` 不能删，文档站的「最后更新」读提交时间，浅克隆取不到。
+
+
 ## 文档
 
 - [在线组件文档](docs-site/index.md)：指南、14 个原子组件、4 个业务组件、间距令牌与断点，`npm run docs:dev` 本地打开
